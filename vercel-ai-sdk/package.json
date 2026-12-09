@@ -9,9 +9,9 @@
     "dist/**/*"
   ],
   "scripts": {
-    "build": "node init && tsup",
+    "build": "tsup",
     "clean": "rm -rf dist",
-    "dev": "node init && nodemon",
+    "dev": "nodemon",
     "lint": "eslint \"./**/*.ts*\"",
     "type-check": "tsc --noEmit",
     "prettier-check": "prettier --check \"./**/*.ts*\"",
